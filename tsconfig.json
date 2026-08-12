@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+<<<<<<< HEAD
+    "types": [
+      "node"
+    ],
+=======
+>>>>>>> 9ff5f8f (auto deploy 12/08/2026 17:14:11,39)
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  }
+<<<<<<< HEAD
+}
+=======
+}
+>>>>>>> 9ff5f8f (auto deploy 12/08/2026 17:14:11,39)

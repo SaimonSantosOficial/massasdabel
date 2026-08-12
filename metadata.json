@@ -1,0 +1,13 @@
+{
+<<<<<<< HEAD
+  "name": "Massas da Bel",
+  "description": "Aplicativo de pedidos online para Massas da Bel com assistente de IA.",
+  "requestFramePermissions": []
+}
+=======
+  "name": "Massas da Bel Official",
+  "description": "Cardápio e pedidos de Massas da Bel Official",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+>>>>>>> 9ff5f8f (auto deploy 12/08/2026 17:14:11,39)
